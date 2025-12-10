@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Транспортная задача</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="controls-panel">
+            <div class="controls-header">
+                <h3 class="controls-title">Панель управления</h3>
+            </div>
+            
+            <div class="control-group">
+                <div class="control-item">
+                    <label for="x">Количество строк:</label>
+                    <input id="x" type="number" value="3" min="2" max="10">
+                </div>
+                
+                <div class="control-item">
+                    <label for="y">Количество столбцов:</label>
+                    <input id="y" type="number" value="3" min="2" max="10">
+                </div>
+                
+                <div class="checkbox-group">
+                    <input type="checkbox" name="cb1" id="check1" value="1"/>
+                    <label for="check1">Заполнить случайными числами</label>
+                </div>
+            </div>
+            
+            <div class="button-group">
+                <button type="button" class="btn btn-generate" onclick="getEquation();">
+                    <span class="icon"></span>Сгенерировать таблицу
+                </button>
+                <button type="button" class="btn btn-example" onclick="getEquation(arrExample1);">
+                    <span class="icon"></span>Пример №1
+                </button>
+                <button type="button" class="btn btn-example-alt" onclick="getEquation(arrExample2);">
+                    <span class="icon"></span>Пример №2
+                </button>
+            </div>
+        </div>
+        
+        <div id="equations"></div>
+        <div id="step"></div>
+    </div>
+    
+    <script src="lab3.js"></script>
+</body>
+</html>

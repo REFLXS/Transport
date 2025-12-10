@@ -1,0 +1,308 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 20px; 
+    background-color: #f5f5f5;
+    color: #333;
+}
+.container {
+    background: white;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+h1 { 
+    color: #2c3e50; 
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3498db;
+}
+h2 { 
+    color: #2c3e50; 
+    border-bottom: 1px solid #e9ecef; 
+    padding-bottom: 8px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+h3 {
+    color: #495057;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/* Панель управления - ИСПРАВЛЕНА */
+.block {
+    background: #f8f9fa;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #e9ecef;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.block label {
+    font-weight: 600;
+    color: #555;
+    margin: 0 5px;
+    white-space: nowrap;
+}
+
+.block input[type="number"] {
+    width: 60px;
+    padding: 6px 8px;
+    border: 1px solid #ced4da;
+    border-radius: 3px;
+    font-size: 14px;
+    background: white;
+}
+
+.block input[type="number"]:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.block input[type="checkbox"] {
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+/* Кнопки - ИСПРАВЛЕНЫ */
+.block input[type="submit"] {
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    margin: 0 5px;
+    min-width: 120px;
+}
+
+.block input[type="submit"]:first-of-type {
+    background: #28a745;
+}
+
+.block input[type="submit"]:first-of-type:hover {
+    background: #218838;
+}
+
+.block input[type="submit"]:nth-of-type(2) {
+    background: #007bff;
+}
+
+.block input[type="submit"]:nth-of-type(2):hover {
+    background: #0069d9;
+}
+
+.block input[type="submit"]:nth-of-type(3) {
+    background: #6f42c1;
+}
+
+.block input[type="submit"]:nth-of-type(3):hover {
+    background: #5a36a9;
+}
+
+/* Область ввода данных */
+#equations {
+    background: white;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #e9ecef;
+}
+#equations h2 {
+    margin-top: 0;
+}
+#equations button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+#equations button:hover {
+    background: #c82333;
+}
+
+/* Область решения */
+#step {
+    background: white;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid #e9ecef;
+}
+#step h2 {
+    margin-top: 0;
+}
+
+/* Таблицы */
+table {
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin: 15px 0;
+    width: auto;
+    min-width: 300px;
+}
+table th, table td {
+    border: 1px solid #dee2e6;
+    padding: 8px;
+    text-align: center;
+    min-width: 50px;
+    font-size: 14px;
+}
+table th {
+    background: #f8f9fa;
+    color: #333;
+    font-weight: 600;
+}
+table td#Y {
+    background: #e9ecef;
+    font-weight: 600;
+}
+table input[type="number"] {
+    width: 60px;
+    padding: 6px;
+    border: 1px solid #ced4da;
+    border-radius: 3px;
+    font-size: 14px;
+    background: white;
+    text-align: center;
+}
+table input[type="number"]:focus {
+    outline: none;
+    border-color: #3498db;
+    background: #fff;
+}
+
+/* Шаги решения */
+.step-container {
+    background: #f8f9fa;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #3498db;
+}
+.step-info {
+    background: #e8f4f8;
+    padding: 12px;
+    border-radius: 4px;
+    margin: 8px 0;
+    border-left: 3px solid #3498db;
+    font-size: 14px;
+}
+.step-info p {
+    margin: 5px 0;
+    line-height: 1.4;
+}
+.step-number {
+    background: #3498db;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* Результаты */
+.result-box {
+    background: #d4edda;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 15px 0;
+    border: 1px solid #c3e6cb;
+}
+.result-item {
+    background: white;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 4px;
+    border-left: 3px solid #28a745;
+    font-size: 14px;
+}
+.result-item strong {
+    color: #2c3e50;
+}
+
+/* Особые ячейки */
+.cell-basis {
+    background: #d4edda !important;
+    color: #155724 !important;
+    font-weight: bold;
+}
+.pivot { 
+    background: #f1c40f !important;
+    font-weight: bold;
+}
+.highlight {
+    background: #fff3cd;
+    color: #856404;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+/* Ошибки и предупреждения */
+.error { 
+    background: #e74c3c;
+    color: white;
+    font-weight: bold;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 4px;
+    text-align: center;
+}
+.warning {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 4px;
+    margin: 10px 0;
+    border-left: 4px solid #dc3545;
+}
+
+/* Математические элементы */
+sub, sup {
+    font-size: 0.8em;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .block {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    .block label {
+        display: block;
+        margin: 5px 0;
+    }
+    .block input[type="number"] {
+        width: 100%;
+    }
+    .block input[type="submit"] {
+        width: 100%;
+        margin: 5px 0;
+    }
+    table {
+        font-size: 12px;
+    }
+    table th, table td {
+        padding: 6px;
+        min-width: 40px;
+    }
+}
